@@ -1,12 +1,9 @@
 # GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning
 
-GROW is a diagnostic egocentric VideoQA benchmark for understanding agricultural decision
-reasoning in real-world orchard operations.
-
 - Project page: https://dahlian00.github.io/GROWPage/
 - Paper (arXiv): https://arxiv.org/abs/2612.00853
 
-**Code and dataset release are coming soon.**
+Code and dataset release are coming soon.
 
 ## Citation
 
